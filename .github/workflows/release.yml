@@ -60,5 +60,5 @@ jobs:
           files: ${{ matrix.files }}
           body: |
             **Windows:** `.msi` installer, or unzip `auto-clicker-windows-portable.zip` and run `auto-clicker.exe`. SmartScreen may warn (not code-signed): *More info → Run anyway*.
-            **macOS:** open the `.dmg` (`arm64` = Apple Silicon, `x64` = Intel). Not notarized: right-click → *Open*. Then allow it in *System Settings → Privacy & Security → Accessibility* for global hotkeys and recording.
+            **macOS:** open the `.dmg` (`arm64` = Apple Silicon, `x64` = Intel). Not notarized, so the first launch says *Apple could not verify "Kell Auto Clicker"…*: click **Done**, then *System Settings → Privacy & Security → Open Anyway* (or run `xattr -cr "/Applications/Kell Auto Clicker.app"`). Then allow it in *System Settings → Privacy & Security → Accessibility* for global hotkeys and recording.
             **Linux:** `.deb` for Debian/Ubuntu, or extract the `.tar.gz` and run `kell-auto-clicker/bin/kell-auto-clicker`. Global hotkeys need an X11 session (Wayland blocks them).
